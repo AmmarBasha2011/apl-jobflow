@@ -1,20 +1,20 @@
 {
-  "name": "jobflow",
-  "package": "jobflow",
-  "version": "1.0.0",
-  "title": "مكتبة jobflow — مكتبة jobflow للغة APL للغة APL",
-  "description": "مكتبة jobflow للغة APL. كلمات عربية للغة APL تلف حزمة jobflow.",
-  "entry": "jobflow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jobflow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jobflow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jobflow"
+ "name": "jobflow",
+ "package": "jobflow",
+ "version": "1.0.0",
+ "title": "مكتبة jobflow للغة APL",
+ "description": "مكتبة jobflow للغة APL. كلمات عربية للغة APL تلف حزمة jobflow.",
+ "entry": "jobflow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jobflow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jobflow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jobflow"
 }
