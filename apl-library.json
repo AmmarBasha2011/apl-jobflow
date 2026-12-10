@@ -3,7 +3,7 @@
  "package": "jobflow",
  "version": "1.0.0",
  "title": "مكتبة jobflow للغة APL",
- "description": "مكتبة jobflow للغة APL. كلمات عربية للغة APL تلف حزمة jobflow.",
+ "description": "كتابة سير عمل حسابي بأسماء عربية: الإعدادات وتطبيق المخططات على المهام.",
  "entry": "jobflow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
